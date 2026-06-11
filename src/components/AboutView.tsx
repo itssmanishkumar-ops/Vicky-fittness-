@@ -41,7 +41,7 @@ export default function AboutView({ onTabChange }: AboutViewProps) {
         <div className="absolute inset-0 z-0">
           <img
             alt="Cinematic squat background"
-            className="w-full h-full object-cover filter brightness-[0.4] grayscale"
+            className="w-full h-full object-cover filter brightness-[0.5] transition-transform duration-700 scale-100 hover:scale-105"
             src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiyF_H_xC6H01W0147dGQxVt5TlgGkUMmy7Ny_hEzc4ir_vT2HHXa22wDsBVWvI4EZLSiPEYIYZVAihbR4WF6IoYBCbWa_18jnyF6JjlkjxdVDOB4xuzsQkd40r8e2aL9Sj9cshBEFi5tIVXVu7GhA6mGeOilpups3UfM8LPJdhLJgWR9JsG6N9rEWnbOsHJ-ML0Ib336inQ8hliUcoriKga-DOmfK-pnwpD7KIAG5qMs36KArzSCilcFTueEyGF45puwdcJMpOZsQ"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-black/40"></div>
@@ -84,7 +84,7 @@ export default function AboutView({ onTabChange }: AboutViewProps) {
 
           <div className="glass-card p-1.5 relative overflow-hidden group rounded-sm">
             <img
-              className="w-full h-[380px] object-cover grayscale group-hover:grayscale-0 transition-all duration-700 rounded-sm"
+              className="w-full h-[380px] object-cover group-hover:scale-105 transition-all duration-700 rounded-sm"
               alt="Meticulously organized gym floor"
               src={GENESIS_IMAGE}
             />
@@ -100,7 +100,7 @@ export default function AboutView({ onTabChange }: AboutViewProps) {
             <div className="relative max-w-[280px]">
               <div className="absolute -inset-4 bg-primary-fixed/20 blur-3xl rounded-full"></div>
               <img
-                className="relative z-10 w-full rounded-sm grayscale hover:grayscale-0 transition-all duration-500 shadow-2xl border border-primary-fixed/30"
+                className="relative z-10 w-full rounded-sm transition-all duration-500 hover:scale-105 shadow-2xl border border-primary-fixed/30"
                 alt="Headshot of Vicky Founder"
                 src={FOUNDER_IMAGE}
               />
@@ -271,7 +271,7 @@ export default function AboutView({ onTabChange }: AboutViewProps) {
       {/* Certifications Partner Logos block */}
       <section className="py-16 border-y border-white/5 bg-black overflow-hidden select-none">
         <div className="max-w-6xl mx-auto px-6 overflow-hidden">
-          <div className="flex flex-wrap justify-center gap-12 md:gap-20 opacity-60 grayscale hover:grayscale-0 transition-all duration-300">
+          <div className="flex flex-wrap justify-center gap-12 md:gap-20 opacity-80 hover:opacity-100 transition-all duration-300">
             <div className="flex flex-col items-center gap-2">
               <AnimatedIcon name="workspace_premium" size={36} className="text-white" />
               <span className="font-headline text-lg text-white uppercase tracking-wider">IFBB Pro Academy</span>
@@ -335,28 +335,28 @@ export default function AboutView({ onTabChange }: AboutViewProps) {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             <div className="overflow-hidden rounded-sm glass-card h-[280px]">
               <img
-                className="w-full h-full object-cover filter grayscale hover:grayscale-0 hover:scale-105 transition-all duration-700"
+                className="w-full h-full object-cover hover:scale-110 transition-all duration-700"
                 alt="Cheering peer deadlift attempt"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7_JeyH0oEzYVGFBjxfCdOHXUMAhXKss0b7cuLzqPf3VnnpWUGvMhKvz5b-4d9DLNUJxhQs6dCDLjyT8GwgU5xmx7p5YmTSPoFNrNcpSDm1SwQMrsTOyL-SvFI-CF9jvbQyXOpQNjO5AjOqDYY1nkh2PF0DaguXuMv1jo0wzFhljZ3boYG_E69anopPPGj7excVW8jpRkz3q8f4bHD-CLhxT9z8lUt_LRKPpRE9n6zwSK6VjOXePaJEnfn6mDFVAegtBXZhFgPqry7"
               />
             </div>
             <div className="overflow-hidden rounded-sm glass-card h-[280px]">
               <img
-                className="w-full h-full object-cover filter grayscale hover:grayscale-0 hover:scale-105 transition-all duration-700"
+                className="w-full h-full object-cover hover:scale-110 transition-all duration-700"
                 alt="Grip steel knurling bar"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeBHJOAbgc-yv5ejYcoS4IEJJ-foMOEwRNiMn3O70ZQk2IXcTQrts-R6Zn6BDoHypi3sZBrOAuGsobWIp5i2RZW5Hk3WWUTqGpemYrJtwDUCLZpt_h2j9CuLnOgwqud-Gz_RVdodEJopXJJG3Dj14VvBey3z3JPxnJ_t13BmcSswTnlkS8vRvmthRbsc18VsrkJ-dM1YPs9_yaeeHVnNLAMk22i4UMY6k3Vhk1OwaaX4PeQNvfTKyjYjhRYKIjXNA0uIUlyxXy9try"
               />
             </div>
             <div className="overflow-hidden rounded-sm glass-card h-[280px]">
               <img
-                className="w-full h-full object-cover filter grayscale hover:grayscale-0 hover:scale-105 transition-all duration-700"
+                className="w-full h-full object-cover hover:scale-110 transition-all duration-700"
                 alt="Active functional training session"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuD55d13eQMv8UBC_TCgnsHJDKkNS3ZbNYgjAGnJKTexSIykQihutwgvvaCh25pyN77ReyQNGJcG1DkGmo5TV5UnKY29n10NPQ6u3U9GNGOWeaMr15vZzI51A55aCIIesU3C45bn-bqrrMPEJ0wy4daBYz5LGbNAPTuDgZOWYPyxFOr5FDMnGoBTu3bGuQmEJpH6HSEk0ySCXpoaodAJLP3rJP3y-5MhJZ4BbKMhjJnCAuNj7KtpB2esNlhiVL1HfhpRfLyjFj6Rgz90"
               />
             </div>
             <div className="overflow-hidden rounded-sm glass-card h-[280px]">
               <img
-                className="w-full h-full object-cover filter grayscale hover:grayscale-0 hover:scale-105 transition-all duration-700"
+                className="w-full h-full object-cover hover:scale-110 transition-all duration-700"
                 alt="Night floor equipment view"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuAM_D0MptAf9BXqjNMnCF_042kcHN-lXmRabQVpm7hH3p_vDOn8nk1PDZpvERh1k9PgJpxTOWTLXJHEmDwHeyVx-lhsR3iPDc568gSCMUx1rYHcqaePTXcnXboLiU3k4rhJdpqy4OomL8ZKZAZGXB9MLbJKhgE4bDo_9Mqz6I9u3ViKtHakJsKH9EMadWW6fGbnTmlRSwRAJx4rmED5gnCB-avMKAmvHn3socpgYDxC_M5jBmFQFfSOvW2lcAWyKbhFikxioPXwquSD"
               />

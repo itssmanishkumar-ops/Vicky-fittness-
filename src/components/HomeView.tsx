@@ -221,8 +221,8 @@ export default function HomeView({ onTabChange }: HomeViewProps) {
             >
               <img
                 alt="Strength Coaching"
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter grayscale contrast-125 group-hover:grayscale-0"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx4mshICGfJl5tS5K_Is2qcund_JgaDw2wHw2XE8ZlcVhOkvf24bAPdrU0zSrYj0AzFtJAJ5tHD5I_4UPrigvYhlFSUtNqwp475SnDweEq9_iAJQ5uQNcBPBbjjYnGB0v5lgt3Qu8JNGieTEbNEfj-FGM5d4FHAGw_ZLZeIqLFVYt-tE0Kop__oORECMzgSwNGlyTUBch1rIXPOjhYLrKaP-wjGZX2V98-NVIE31R7vMRg7_ya0qHaHlcVUPxzzOzJBvcPTAKc-w-B"
+                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter contrast-110"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx4mshICGfJl5tS5K_Is2qcund_JgaDw2wHw2XE8ZlcVhOkvf24bAPdrU0zSrYj0AzFtJAJ5tHD5I_4UPrigvYhlFSUtNqwp475SnDweEq9_iAJQ5uQNcBPBbjjYnGB0v5lgt3Qu8JNGieTEbNEfj-FGM5d4FHAGw_ZLZeIqLFVYt-tE5Kop__oORECMzgSwNGlyTUBch1rIXPOjhYLrKaP-wjGZX2V98-NVIE31R7vMRg7_ya0qHaHlcVUPxzzOzJBvcPTAKc-w-B"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent p-8 flex flex-col justify-end">
                 <h3 className="font-headline text-3xl uppercase text-white mb-2 group-hover:text-primary-fixed transition-colors">Strength &amp; Conditioning</h3>
@@ -239,7 +239,7 @@ export default function HomeView({ onTabChange }: HomeViewProps) {
             >
               <img
                 alt="Hypertrophy Focused"
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter grayscale contrast-125 group-hover:grayscale-0"
+                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter contrast-110"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUDQUJXQywD6nxBdTFI8C2kPSo6-5uIyCu3YKWEnkNkXDftuo7RO4GDCNZev9KaXWb5c_6qO7sNWJjyO9KCnt5jDqJ17Jdrhfw6oYVHfQY1g3C26UIagg0CGY1UhKhzwQEv08XIGFRDvhG1PwLiNRfwbb9PyIC5OI5j9T5aHeb_MaeFTY2XORcvObN7vOR_BYDRIxGFnlPvyzLkb1rVtgb6XqADSsfcA02in12YpgqC2yyy_bwUHsKwPa2W5HFQypDGuULu3Yza_DU"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent p-8 flex flex-col justify-end">
@@ -257,7 +257,7 @@ export default function HomeView({ onTabChange }: HomeViewProps) {
             >
               <img
                 alt="CrossFit training session"
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter grayscale contrast-125 group-hover:grayscale-0"
+                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter contrast-110"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDK1RfimHT8BKSv1g8UbFk_HF-CFDgQWVG618FibUT4KSdFNfrC7-8GqHbAVJwjOi6S8fDabHTA3CueUEUghWaz-WzSJ392LSYFDxlFk_USt9iSZA0IdUGaPBTw00VQEMN01GTlgf74mLblXC0kl4P2eePwZv002T4UBNzLU2LiSE4Bb2KClXok4wzzdzy2YxOsR2Mhu1WLRGjI6KDFbxOhC2AtgGCdNBnU1DHnZBeU0GOEtMsx6DSZ0GfW_OSNMFZs07hyL7Cx42yZ"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent p-8 flex flex-col justify-end">
@@ -275,7 +275,7 @@ export default function HomeView({ onTabChange }: HomeViewProps) {
             >
               <img
                 alt="Personal Trainer guiding"
-                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter grayscale contrast-125 group-hover:grayscale-0"
+                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter contrast-110"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnfoIFuAZfrmmKtT5xldvrAsgBRycZqHZw-1tJR_EafjF87Wt7K0iA9RVThYhcUxYkC3ScLhGYD4vWs10Y5_I-CsjlyjLAZSB7PsSE7xrWwdxTlkcwQ0A8Y4W6XqQZS8JA1q0GJMiFPwkdETC-SC9RBLndERuWRz11iX-ap4-rxgXd8uwBZL_SA5BvOpQPqEmoA36aCePF1f0Lwjnw6odvL5CUxdL4mOGUOBj3brXXIwcKiipNQhSzVEprBrTN_czYv927kieCIPcF"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent p-8 flex flex-col justify-end">
@@ -302,7 +302,7 @@ export default function HomeView({ onTabChange }: HomeViewProps) {
               <div key={i} className="group relative aspect-square overflow-hidden rounded-sm glass-card">
                 <img
                   alt={fac.title}
-                  className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500 scale-102 group-hover:scale-105"
+                  className="w-full h-full object-cover transition-all duration-500 scale-100 group-hover:scale-110"
                   src={fac.image}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4 flex flex-col justify-end">
@@ -331,7 +331,7 @@ export default function HomeView({ onTabChange }: HomeViewProps) {
                 <div className="relative overflow-hidden rounded-full aspect-square max-w-[280px] mx-auto border-4 border-transparent group-hover:border-primary-fixed transition-all duration-500">
                   <img
                     alt={coach.name}
-                    className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-500 scale-102"
+                    className="w-full h-full object-cover transition-all duration-500 scale-100 group-hover:scale-110"
                     src={coach.image}
                   />
                 </div>
@@ -439,7 +439,7 @@ export default function HomeView({ onTabChange }: HomeViewProps) {
                 <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-primary-fixed bg-surface-container shrink-0">
                   <img
                     alt={TESTIMONIALS[0].name}
-                    className="w-full h-full object-cover filter grayscale"
+                    className="w-full h-full object-cover transition-transform duration-505 hover:scale-110"
                     src={TESTIMONIALS[0].image}
                   />
                 </div>

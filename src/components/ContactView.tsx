@@ -38,7 +38,7 @@ export default function ContactView({ onTabChange }: ContactViewProps) {
         <div className="absolute inset-0 z-0">
           <img
             alt="Elite performance athlete gym setup"
-            className="w-full h-full object-cover filter brightness-[0.35] grayscale scale-102"
+            className="w-full h-full object-cover filter brightness-[0.4] scale-100 hover:scale-105 transition-transform duration-[10000ms] ease-out"
             src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9BnicaKyy9rPKGG35-rgz863NI1_53d62wcjecZmTBb72gJdAmX0keEtpvaRnx1tdiUVj_vws7QraAYkSrbSipR7-GFBgkf482XHwXTU00TTWMK6SmHWlMnZyxh-R9z8SndaHI4u9CfOdgNfH-ePfRWgwiv4b5tpCmbuqJk_kPDscZ37hyBeSjSwY2VqWPmvsViFQT7I9TmLpo7uhrvl3fC00jYrLvPKlTYsvOgzjMbPFJglHXMTZJAeL8t0dKG5uqf-qvy7ks0M1"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/60"></div>
@@ -435,7 +435,7 @@ export default function ContactView({ onTabChange }: ContactViewProps) {
                 allowFullScreen={true} 
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
-                className="absolute inset-0 filter invert-[90%] hue-rotate-[180deg] contrast-[110%] brightness-[85%] grayscale"
+                className="absolute inset-0"
               />
             </div>
           </div>

@@ -41,7 +41,7 @@ export default function ProgramsView({ onTabChange }: ProgramsViewProps) {
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/50 z-10"></div>
           <img
-            className="w-full h-full object-cover filter grayscale contrast-125 brightness-50 scale-102"
+            className="w-full h-full object-cover filter contrast-110 brightness-50 scale-100 hover:scale-105 transition-transform duration-[10000ms] ease-out"
             alt="Cinematic luxury gym interior at night"
             src="https://lh3.googleusercontent.com/aida-public/AB6AXuBofe8lZ_b_KpMWQ-htQIYHS01YPg-QaTuafHXqO2zKdrxJrXmSR4QticsUinVbtwnjSVkGPvQZxS8qTEY9r0AhQxm8D4vv8oJaX6ovhX3npTGlNZTE0rXFTBEj90CihTth5Hovxym0Ht5UHz193uPR2PRrXS26bHWnQt5UtmCMghg6R7sOrYESM9SJHAbw9yQmzcqsItsa8tAiJBP8a7D3gt3AszqFrAGtkgOa1H8RIz5NSWXVNTgWs5m8dbrV7oemSQNkEnBua8tZ"
           />
@@ -137,7 +137,7 @@ export default function ProgramsView({ onTabChange }: ProgramsViewProps) {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             <div className="md:col-span-2 glass-card p-10 rounded-sm flex flex-col justify-end min-h-[300px] relative group overflow-hidden">
               <img
-                className="absolute inset-0 w-full h-full object-cover opacity-25 grayscale group-hover:scale-105 transition-transform duration-700 pointer-events-none"
+                className="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:scale-105 transition-transform duration-700 pointer-events-none"
                 alt="Expert coaching feedback session"
                 src={PROTOCOL_COACH_IMAGE}
               />
@@ -328,7 +328,7 @@ export default function ProgramsView({ onTabChange }: ProgramsViewProps) {
         <div className="relative bg-surface-container rounded-sm p-12 md:p-24 overflow-hidden text-center border border-white/5">
           <div className="absolute inset-0 z-0">
             <img
-              className="w-full h-full object-cover opacity-15 filter grayscale brightness-50 pointer-events-none"
+              className="w-full h-full object-cover opacity-25 filter brightness-50 pointer-events-none hover:scale-105 transition-transform duration-1000"
               alt="Gym floor heavy dumbbells background"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrH0TMf3VDKW6vwOizkkNefJ5NFso8m4qn5HQq5JL34yi_5yw-voRpAR_ZdqWTkx4f38_yLtNdFYCU4qUcq4WHzcmwLDjoB01j8Yg4p8DIOwCE8Eat09bzAoeZUc5za4PzyJjVnSWbQCW_jfRHLYaKXrITtCYuAgvGxnm_CmJIsKO5Yb4t-bpilwrdK3mA8Hnyu5oW5R2fk781ziaxLFkQlh5ihE2pKaLXfvq0kKLBn4Tmwe0SYWAgVbTmQkeDTpwIk88ixtI3KsSx"
             />

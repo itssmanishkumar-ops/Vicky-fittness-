@@ -54,7 +54,7 @@ export default function ExpertsView({ onTabChange }: ExpertsViewProps) {
           <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
           <img
             alt="Black and white fitness background grid"
-            className="w-full h-full object-cover filter brightness-[0.3] grayscale"
+            className="w-full h-full object-cover filter brightness-[0.35] transition-transform duration-[10000ms] hover:scale-105"
             src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtMzrkQUqQrASGlp9wA5QkS-0gZA4zo8xyJy5g2QrSLC2gIwlY6M2EOlR5vHsDOpnRhvvFyN9Ph9Uj4VloOwWv1Jgqi50vzle8Is1qJsvSDY1dJDcEbQpFf9Qjh5X6Ebkntntu8UehCjZeiipr0LJEil1ClTZiQO6BOXff-fhvuEb0T9OlreYvyWLtOeAruSAwYgtkFPbQco1LOKJODPD2OSKjKeAfhY5lGQ2X-zuQg1Z4yb_4yo7Mp7AIAXgdWz6oLQ7u5H7PVkst"
           />
         </div>
@@ -144,7 +144,7 @@ export default function ExpertsView({ onTabChange }: ExpertsViewProps) {
               <div className="relative h-[420px] overflow-hidden">
                 <img
                   alt={coach.name}
-                  className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 transition-all duration-700 rounded-t-sm"
+                  className="w-full h-full object-cover transition-all duration-700 rounded-t-sm group-hover:scale-110"
                   src={coach.image}
                 />
                 <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-[#131313] via-[#131313]/55 to-transparent pt-12">
@@ -211,7 +211,7 @@ export default function ExpertsView({ onTabChange }: ExpertsViewProps) {
               <div className="absolute inset-0 z-0 opacity-15 transition-opacity group-hover:opacity-20 pointer-events-none">
                 <img
                   alt="Clinical metrics equipment interface"
-                  className="w-full h-full object-cover filter grayscale contrast-125"
+                  className="w-full h-full object-cover filter contrast-110 group-hover:scale-105 transition-transform duration-700"
                   src={PROTOCOL_SCIENCE_BG}
                 />
               </div>

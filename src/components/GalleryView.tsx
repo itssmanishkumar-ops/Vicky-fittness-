@@ -26,7 +26,7 @@ export default function GalleryView({ onTabChange }: GalleryViewProps) {
         <div className="absolute inset-0 z-0">
           <img
             alt="Premium gym floor outline"
-            className="w-full h-full object-cover filter brightness-[0.4] grayscale scale-102"
+            className="w-full h-full object-cover filter brightness-[0.45] scale-100 hover:scale-105 transition-transform duration-[10000ms] ease-out"
             src={GALLERY_MAIN_BG}
           />
           <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-background/40 to-background"></div>
@@ -95,7 +95,7 @@ export default function GalleryView({ onTabChange }: GalleryViewProps) {
                   <div className="relative w-full h-full overflow-hidden">
                     <img
                       alt={item.title}
-                      className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 group-hover:scale-103 transition-all duration-700 pointer-events-none"
+                      className="w-full h-full object-cover group-hover:scale-110 transition-all duration-700 pointer-events-none"
                       src={item.image}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end">
@@ -144,7 +144,7 @@ export default function GalleryView({ onTabChange }: GalleryViewProps) {
               >
                 <img
                   alt="Before transformation"
-                  className="absolute inset-y-0 left-0 w-full h-[500px] object-cover filter grayscale contrast-125 opacity-70"
+                  className="absolute inset-y-0 left-0 w-full h-[500px] object-cover filter contrast-125 opacity-90"
                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSSddvTRMOcP4TWnqS9cc6MDCPOYwPeLoan38adUN8kf5Q6hqCMjYBym4BSqyMmDhbvEStmXAk_LmN9KsHCAg5JzBTfVlmxOLs-zPEwf41Wio8NNyCC_iDfX0mbY4j4z0K1Aqzhm1zaaPBbp_5LfDElVXwHyH5lC2QhHeqLvCvs9QXXM4sOfS899QISosbnn66Ot5i6A648NsohXfuHWZmAubrR1uVKvqZFdZAnbIkha9B423rcXZRKe-D0b7ibPRjq8z4nihhvFcm"
                   style={{ minWidth: '400px', width: '100%', height: '100%' }}
                 />
@@ -244,28 +244,28 @@ export default function GalleryView({ onTabChange }: GalleryViewProps) {
             <div className="aspect-square bg-surface-container overflow-hidden group rounded-sm border border-white/5">
               <img
                 alt="Social item 1"
-                className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 pointer-events-none"
+                className="w-full h-full object-cover group-hover:scale-110 transition-all duration-700 pointer-events-none"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGsTCSnYHHXbNR0ws1gY4aunW5rtCgo-XMfFT1lCf5DnhWat2ZBb1j5tjND2rWaHSiOqlLY17BoyY3XUA3RJ5H6LU4FC-n5tmcDpkfQid542nQAUDPzJnXSoRJLcJnSP_-yCsy9Y36wbZ7EDLtBh-qG1d1UGU3luIjvgpzP4Ev06lB681qb-HZpL0HS9aFwxUneChuvIHujjRe5zxXD-D086RO1ZzLMtuN0rFm2G8A1srUlj4TKvvHTL_MbLrNbuffoBlWKmNun8zr"
               />
             </div>
             <div className="aspect-square bg-surface-container overflow-hidden group rounded-sm border border-white/5">
               <img
                 alt="Social item 2"
-                className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 pointer-events-none"
+                className="w-full h-full object-cover group-hover:scale-110 transition-all duration-700 pointer-events-none"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBtY-F5Duy13dEHIeP1qmpxqdUhVrAfw5WWvSQkVWz1xK5K5JLuPOH3dw9pNht7gEm1xllXFHKt7QzdqP27OWRzuj9mH9t0HjADjQlIPZBPfi2Kn6fAidGgTL0uuzwmD61v4oKIqKQHGTqXzpYTAzOoqRj_q_NQPZCD7pqa1QSERQX9v_RHLwoyZeFg85bO84_tk02w5FqsrVxU3vslHryqtemJ0XZ_NJMB9-SP9vl_JuM_--TQp9X68vuj72zXacd6o5tEJS71oQ0"
               />
             </div>
             <div className="aspect-square bg-surface-container overflow-hidden group rounded-sm border border-white/5">
               <img
                 alt="Social item 3"
-                className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 pointer-events-none"
+                className="w-full h-full object-cover group-hover:scale-110 transition-all duration-700 pointer-events-none"
                 src={GALLERY_MAIN_BG}
               />
             </div>
             <div className="aspect-square bg-surface-container overflow-hidden group rounded-sm border border-white/5">
               <img
                 alt="Social item 4"
-                className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 pointer-events-none"
+                className="w-full h-full object-cover group-hover:scale-110 transition-all duration-700 pointer-events-none"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSSddvTRMOcP4TWnqS9cc6MDCPOYwPeLoan38adUN8kf5Q6hqCMjYBym4BSqyMmDhbvEStmXAk_LmN9KsHCAg5JzBTfVlmxOLs-zPEwf41Wio8NNyCC_iDfX0mbY4j4z0K1Aqzhm1zaaPBbp_5LfDElVXwHyH5lC2QhHeqLvCvs9QXXM4sOfS899QISosbnn66Ot5i6A648NsohXfuHWZmAubrR1uVKvqZFdZAnbIkha9B423rcXZRKe-D0b7ibPRjq8z4nihhvFcm"
               />
             </div>
