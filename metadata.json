@@ -1,0 +1,6 @@
+{
+  "name": "Vicky Fitness",
+  "description": "Elite fitness and physique transformation hub in Motihari, built with high-octane luxury styling and evidence-based athletic training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
